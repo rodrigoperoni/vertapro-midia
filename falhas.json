@@ -5,7 +5,7 @@
     "proxima": "2026-11-27T07:15:45.039Z"
   },
   "_pausa_facebook": "2026-11-27T07:15:45.039Z",
-  "_ultima_tentativa_facebook": "2026-12-13T20:00:06.682Z",
+  "_ultima_tentativa_facebook": "2026-12-13T23:00:17.468Z",
   "2026-11-19-1900-vertapro-tutorial-9-relatorio-whatsapp-voz-elvis|facebook": {
     "tentativas": 1,
     "erro": "FB 400 Limitamos a frequência com que você pode postar, comentar ou fazer outras coisas em um determinado intervalo de tempo para ajudar a proteger a comunidade contra spam. Você pode tentar novamente mais tarde. Saiba mais",
@@ -15,5 +15,10 @@
     "tentativas": 3,
     "erro": "400 Error validating access token: Session has expired on Sunday, 13-Dec-26 08:15:58 PST. The current time is Sunday, 13-Dec-26 13:10:44 PST.",
     "proxima": "2026-12-14T00:10:44.794Z"
+  },
+  "2026-12-13-1900-s07-enquete-lista-de-presentes|instagram": {
+    "tentativas": 1,
+    "erro": "400 Error validating access token: Session has expired on Sunday, 13-Dec-26 08:15:58 PST. The current time is Sunday, 13-Dec-26 15:00:15 PST.",
+    "proxima": "2026-12-13T23:10:15.905Z"
   }
 }
