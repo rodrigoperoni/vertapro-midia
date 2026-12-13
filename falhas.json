@@ -17,8 +17,8 @@
     "proxima": "2026-12-14T00:10:44.794Z"
   },
   "2026-12-13-1900-s07-enquete-lista-de-presentes|instagram": {
-    "tentativas": 1,
-    "erro": "400 Error validating access token: Session has expired on Sunday, 13-Dec-26 08:15:58 PST. The current time is Sunday, 13-Dec-26 15:00:15 PST.",
-    "proxima": "2026-12-13T23:10:15.905Z"
+    "tentativas": 2,
+    "erro": "400 Error validating access token: Session has expired on Sunday, 13-Dec-26 08:15:58 PST. The current time is Sunday, 13-Dec-26 15:10:43 PST.",
+    "proxima": "2026-12-14T00:10:43.392Z"
   }
 }
