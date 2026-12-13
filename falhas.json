@@ -12,8 +12,8 @@
     "proxima": "2026-11-26T01:11:12.561Z"
   },
   "2026-12-13-1600-estoque-carrossel-glossario-do-bolso|instagram": {
-    "tentativas": 2,
-    "erro": "400 Error validating access token: Session has expired on Sunday, 13-Dec-26 08:15:58 PST. The current time is Sunday, 13-Dec-26 12:10:37 PST.",
-    "proxima": "2026-12-13T21:10:38.053Z"
+    "tentativas": 3,
+    "erro": "400 Error validating access token: Session has expired on Sunday, 13-Dec-26 08:15:58 PST. The current time is Sunday, 13-Dec-26 13:10:44 PST.",
+    "proxima": "2026-12-14T00:10:44.794Z"
   }
 }
