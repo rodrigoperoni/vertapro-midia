@@ -12,13 +12,13 @@
     "proxima": "2026-11-26T01:11:12.561Z"
   },
   "2026-12-13-1600-estoque-carrossel-glossario-do-bolso|instagram": {
-    "tentativas": 3,
-    "erro": "400 Error validating access token: Session has expired on Sunday, 13-Dec-26 08:15:58 PST. The current time is Sunday, 13-Dec-26 13:10:44 PST.",
-    "proxima": "2026-12-14T00:10:44.794Z"
+    "tentativas": 4,
+    "erro": "400 Error validating access token: Session has expired on Sunday, 13-Dec-26 08:15:58 PST. The current time is Sunday, 13-Dec-26 16:10:48 PST.",
+    "proxima": "2026-12-14T00:10:48.351Z"
   },
   "2026-12-13-1900-s07-enquete-lista-de-presentes|instagram": {
-    "tentativas": 2,
-    "erro": "400 Error validating access token: Session has expired on Sunday, 13-Dec-26 08:15:58 PST. The current time is Sunday, 13-Dec-26 15:10:43 PST.",
-    "proxima": "2026-12-14T00:10:43.392Z"
+    "tentativas": 3,
+    "erro": "400 Error validating access token: Session has expired on Sunday, 13-Dec-26 08:15:58 PST. The current time is Sunday, 13-Dec-26 16:10:49 PST.",
+    "proxima": "2026-12-14T03:10:49.938Z"
   }
 }
